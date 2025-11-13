@@ -1,0 +1,30 @@
+body {
+    background-color: rgb(70, 70, 70);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(227, 206, 131);
+}
+
+h2 {
+    margin-top: 6vw;
+    margin-left: 20vw;
+}
+
+p {
+    margin-bottom: 3vw;
+}
+
+.column1 {
+    margin-left: 12vw;
+    float: left;
+    width: 25%;
+}
+
+.column2 {
+    float: left;
+    width: 40%;
+    margin-left: 2vw;
+}
+
+a {
+    color: aqua;
+}

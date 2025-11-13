@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{name}}</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <p><a href="/index/">back</a></p>
+    <h2>{{name}}</h2>
+    <div class="column1">
+        <h3>Abilities:</h3>
+        {{content | safe}}
+    </div>
+    <div class="column2">
+        <img src="../{{imgfile}}" alt="{{name}}">
+        <sub>I dont have pictures of the CA characters on me. Just... pretend this is {{name}}.</sub>
+    </div>
+</body>
+</html>
